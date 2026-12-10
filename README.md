@@ -1,3 +1,6 @@
+# 本项目已转入维护模式，不再添加新功能
+按键宏的Rust重写已经开源在https://github.com/WeijieH/OSkeyHelper
+
 # D3keyHelper
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
